@@ -1,0 +1,6 @@
+com\expense\service\ExpenseService.class
+com\expense\dao\ExpenseDao.class
+com\expense\controller\ExpenseController.class
+com\expense\config\WebMvcConfig.class
+com\expense\model\Expense.class
+com\expense\config\WebAppInitializer.class
